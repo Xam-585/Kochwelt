@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="./img/logo_small.png">
+    <title>Butter Chicken</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="headerwidth">
+        <header>
+            <a href="./index.html">
+                <img src="./img/logo.png" alt="Logo">
+            </a>
+            <menu class="dNone">
+                <a href="./index.html">Start</a>
+                <a class="active" href="./rezept.html">Rezept des Tages</a>
+                <a href="./kontakt.html">Kontakt</a>
+                <a href="./impressum.html">Impressum</a>
+            </menu>
+            <div class="topnav">
+                <a href="#home" class="active">
+                    <div class="mobile_nav" onclick="navBarButton(this), navbarFunction()">
+                        <!-- this: ->all elements in this container-->
+                        <div class="bar1"></div>
+                        <div class="bar2"></div>
+                        <div class="bar3"></div>
+                    </div>
+                </a>
+            </div>
+        </header>
+    </div>
+    <div id="mobileLinks" class="nav_disable nav_mobil_container dNone_nav">
+        <div>
+            <div class="navH"><a href="./index.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Start</a></div>
+            <div class="navH"><a href="./rezept.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Rezept des Tages</a></div>
+            <div class="navH"><a href="./kontakt.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Kontakt</a></div>
+            <div class="navH"><a href="./impressum.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Impressum</a></div>
+        </div>
+    </div>
+    <section class="mainwidth">
+        <main>
+            <section class="recipeHeader">
+                <h1>Butter Chicken</h1>
+                <img src="./img/butterChicken1980px.jpg" alt="butter chicken" class="recipeMainImg">
+                <div class="recipeInfo">
+                    <div class="recipeTime recipeInfoBox">
+                        <span>
+                            <svg class="recipe_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                <path d="M464 256a208 208 0 1 1 -416 0 208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0 
+                        256 256 0 1 0 -512 0zM232 120l0 136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 
+                        33.3-6.7s4.4-25.9-6.7-33.3L280 243.2 280 120c0-13.3-10.7-24-24-24s-24 10.7-24 24z" />
+                            </svg>
+                        </span>
+                        <p>60 Min.</p>
+                    </div>
+                    <div class="recipeLevel recipeInfoBox">
+                        <span>
+                            <svg class="recipe_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                <path d="M192 80c0-26.5 21.5-48 48-48l32 0c26.5 0 48 21.5 48 48l0 352c0 26.5-21.5 48-48 
+                        48l-32 0c-26.5 0-48-21.5-48-48l0-352zM0 272c0-26.5 21.5-48 48-48l32 0c26.5 0 48 21.5 48 
+                        48l0 160c0 26.5-21.5 48-48 48l-32 0c-26.5 0-48-21.5-48-48L0 272zM432 96l32 0c26.5 0 48 21.5 
+                        48 48l0 288c0 26.5-21.5 48-48 48l-32 0c-26.5 0-48-21.5-48-48l0-288c0-26.5 21.5-48 48-48z" />
+                            </svg>
+                        </span>
+                        <p>normal</p>
+                    </div>
+                    <div class="recipeDate recipeInfoBox">
+                        <span>
+                            <svg class="recipe_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                <path d="M120 0c13.3 0 24 10.7 24 24l0 40 160 0 0-40c0-13.3 10.7-24 24-24s24 10.7 24 24l0 40 
+                        32 0c35.3 0 64 28.7 64 64l0 288c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 128C0 
+                        92.7 28.7 64 64 64l32 0 0-40c0-13.3 10.7-24 24-24zm0 112l-56 0c-8.8 0-16 7.2-16 16l0 48 352 
+                        0 0-48c0-8.8-7.2-16-16-16l-264 0zM48 224l0 192c0 8.8 7.2 16 16 16l320 0c8.8 0 16-7.2 
+                        16-16l0-192-352 0z" />
+                            </svg>
+                        </span>
+                        <p>17.12.2025</p>
+                    </div>
+                </div>
+                <hr class="line">
+            </section>
+            <section class="ingredients">
+                <form class="ingredientsHeader" onsubmit="return false">
+                    <h3 for="portions" class="portions">Zutaten für</h3>
+                    <div class="ingredientsPortions">
+                        <input type="number" name="portions" id="numberOfPortions" class="numberOfPortions portionsBox"
+                            min="1" max="20" value="4" required>
+                        <button id="calculatePortions" class="calculatePortions portionsBox">Portionen</button>
+                    </div>
+                </form>
+                <!-- <p class="errorbox">Bitte gebe eine Zahl zwischen 1 und 20 ein</p> -->
+                <table class="ingredientsTable" id="ingredientsTable">
+                    <tr class="tableRow">
+                        <td class="quantities">500</td>
+                        <td class="unit">g</td>
+                        <td class="ingredient">Hähnchenburst</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">150</td>
+                        <td class="unit">ml</td>
+                        <td class="ingredient">Sahne</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">150</td>
+                        <td class="unit">g</td>
+                        <td class="ingredient">Joghurt</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">500</td>
+                        <td class="unit">g</td>
+                        <td class="ingredient">Tomaten, passierte</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">10</td>
+                        <td class="unit">g</td>
+                        <td class="ingredient">Ingwer</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">2</td>
+                        <td class="unit">Zehe(n)</td>
+                        <td class="ingredient">Knoblauch</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">1</td>
+                        <td class="unit">EL</td>
+                        <td class="ingredient">Garam Masala</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">1</td>
+                        <td class="unit">TL</td>
+                        <td class="ingredient">Zitronensaft</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">4</td>
+                        <td class="unit">TL</td>
+                        <td class="ingredient">Butter</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">2</td>
+                        <td class="unit"></td>
+                        <td class="ingredient">Zwiebel(n)</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">1</td>
+                        <td class="unit">TL</td>
+                        <td class="ingredient">Zimt</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">2</td>
+                        <td class="unit">TL</td>
+                        <td class="ingredient">Salz</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">3</td>
+                        <td class="unit">TL</td>
+                        <td class="ingredient">Cayennepfeffer</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">1</td>
+                        <td class="unit">TL</td>
+                        <td class="ingredient">Paprikapulver</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">1</td>
+                        <td class="unit">EL</td>
+                        <td class="ingredient">Honig</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">1</td>
+                        <td class="unit">TL</td>
+                        <td class="ingredient">Koriander</td>
+                    </tr>
+                </table>
+            </section>
+            <section class="preparation">
+                <h2 class="preparationHeader">Zubereitung</h2>
+                <div class="preparationTime">
+                    <div class="recipeTime recipeInfoBox">
+                        <span>
+                            <svg class="recipe_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                <path d="M464 256a208 208 0 1 1 -416 0 208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0 
+                        256 256 0 1 0 -512 0zM232 120l0 136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 
+                        33.3-6.7s4.4-25.9-6.7-33.3L280 243.2 280 120c0-13.3-10.7-24-24-24s-24 10.7-24 24z" />
+                            </svg>
+                        </span>
+                        <p>Vorbereitungszeit ca. 30 Min.</p>
+                    </div>
+                    <div class="recipeTime recipeInfoBox">
+                        <span>
+                            <svg class="recipe_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                <path d="M464 256a208 208 0 1 1 -416 0 208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0 
+                        256 256 0 1 0 -512 0zM232 120l0 136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 
+                        33.3-6.7s4.4-25.9-6.7-33.3L280 243.2 280 120c0-13.3-10.7-24-24-24s-24 10.7-24 24z" />
+                            </svg>
+                        </span>
+                        <p>Kochzeit ca. 30 Min.</p>
+                    </div>
+                </div>
+                <article class="preparationDirection">
+                    <p>
+                        Die Hähnchenbrust in Stücke schneiden.
+                    </p>
+                    <p>
+                        Aus Paprikapulver, Zitronensaft, Salz, Joghurt,
+                        Cayennepfeffer, Garam Masala, Ingwer und Knoblauchzehe
+                        eine Marinade herstellen. Das Fleisch mit der Marinade
+                        mischen. Mindestens eine Stunde einziehen lassen. <br>
+                        Tipp: Besser ist es, das Fleisch bereits am Vortag zu
+                        marinieren und über Nacht in den Kühlschrank zu stellen.
+                    </p>
+                    <p>
+                        Den Ofen auf 200 °C Ober-/Unterhitze vorheizen, dann das
+                        Fleisch in einer Auflaufform für 25 Minuten darin garen.
+                    </p>
+                    <p>
+                        Die Zwiebel klein hacken und in 2 EL Butter glasig
+                        anschwitzen. Die passierten Tomaten, den Zimt, Salz,
+                        Cayennepfeffer, Ingwer und Knoblauchzehe hinzugeben.
+                        Alles 20 Minuten mit Deckel und bei niedriger Temperatur
+                        köcheln lassen. Gelegentlich umrühren. Nun die restlichen
+                        2 EL Butter, den Honig und die Sahne hinzufügen, weitere
+                        3 Minuten köcheln. Das Fleisch aus der Marinade nehmen,
+                        in die Soße geben, kurz umrühren und 2 Minuten
+                        mitköcheln lassen.
+                    </p>
+                    <p>
+                        Dazu passt Reis oder Naan.
+                        Tipp: Wer gerne Koriandergrün mag, der kann ganz am
+                        Ende noch ein paar frisch gehackte Blätter hinzufügen.
+                    </p>
+                </article>
+            </section>
+            <section class="recipeCreator">
+                <h2 class="recipeCreatorHeader">Rezept erstellt von</h2>
+                <div class="recipeCreatorContent">
+                    <img src="./img/img_matthias.jpeg" alt="" class="recipeCreator_img">
+                    <h6 class="recipeCreatorName">Matthias</h6>
+                </div>
+            </section>
+        </main>
+    </section>
+    <section class="footersection">
+        <footer>
+            <div>
+                <img class="logofooter" src="./img/logo.png">
+                <img class="mobilelogofooter" src="./img/logo_small.png" alt="">
+            </div>
+            <div class="footerIcon">
+                <a href="https://www.facebook.com/" target="blank"><img class="icon"
+                        src="./img/icons/facebook_logo.png"></a>
+                <a href="https://www.instagram.com/" target="blank"><img class="icon"
+                        src="./img/icons/instagrram_logo.png"></a>
+                <a href="https://www.twitter.com/" target="blank"><img class="icon"
+                        src="./img/icons/twitter-logo.png"></a>
+            </div>
+        </footer>
+    </section>
+    <script src="main.js" defer></script>
+</body>
+
+</html>

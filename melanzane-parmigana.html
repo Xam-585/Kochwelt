@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="./img/logo_small.png">
+    <title>Melanzane Parmigana</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="headerwidth">
+        <header>
+            <a href="./index.html">
+                <img src="./img/logo.png" alt="Logo">
+            </a>
+            <menu class="dNone">
+                <a href="./index.html">Start</a>
+                <a class="active" href="./rezept.html">Rezept des Tages</a>
+                <a href="./kontakt.html">Kontakt</a>
+                <a href="./impressum.html">Impressum</a>
+            </menu>
+            <div class="topnav">
+                <a href="#home" class="active">
+                    <div class="mobile_nav" onclick="navBarButton(this), navbarFunction()">
+                        <!-- this: ->all elements in this container-->
+                        <div class="bar1"></div>
+                        <div class="bar2"></div>
+                        <div class="bar3"></div>
+                    </div>
+                </a>
+            </div>
+        </header>
+    </div>
+    <div id="mobileLinks" class="nav_disable nav_mobil_container dNone_nav">
+        <div>
+            <div class="navH"><a href="./index.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Start</a></div>
+            <div class="navH"><a href="./rezept.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Rezept des Tages</a></div>
+            <div class="navH"><a href="./kontakt.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Kontakt</a></div>
+            <div class="navH"><a href="./impressum.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Impressum</a></div>
+        </div>
+    </div>
+    <section class="mainwidth">
+        <main>
+            <section class="recipeHeader">
+                <h1>Melanzane Parmigana</h1>
+                <img src="./img/delicious-5431267_1280.jpg" alt="melanzane permigana" class="recipeMainImg">
+                <div class="recipeInfo">
+                    <div class="recipeTime recipeInfoBox">
+                        <span>
+                            <svg class="recipe_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                <path d="M464 256a208 208 0 1 1 -416 0 208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0 
+                        256 256 0 1 0 -512 0zM232 120l0 136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 
+                        33.3-6.7s4.4-25.9-6.7-33.3L280 243.2 280 120c0-13.3-10.7-24-24-24s-24 10.7-24 24z" />
+                            </svg>
+                        </span>
+                        <p>1 Std. 15 Min.</p>
+                    </div>
+                    <div class="recipeLevel recipeInfoBox">
+                        <span>
+                            <svg class="recipe_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                <path d="M192 80c0-26.5 21.5-48 48-48l32 0c26.5 0 48 21.5 48 48l0 352c0 26.5-21.5 48-48 
+                        48l-32 0c-26.5 0-48-21.5-48-48l0-352zM0 272c0-26.5 21.5-48 48-48l32 0c26.5 0 48 21.5 48 
+                        48l0 160c0 26.5-21.5 48-48 48l-32 0c-26.5 0-48-21.5-48-48L0 272zM432 96l32 0c26.5 0 48 21.5 
+                        48 48l0 288c0 26.5-21.5 48-48 48l-32 0c-26.5 0-48-21.5-48-48l0-288c0-26.5 21.5-48 48-48z" />
+                            </svg>
+                        </span>
+                        <p>normal</p>
+                    </div>
+                    <div class="recipeDate recipeInfoBox">
+                        <span>
+                            <svg class="recipe_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                <path d="M120 0c13.3 0 24 10.7 24 24l0 40 160 0 0-40c0-13.3 10.7-24 24-24s24 10.7 24 24l0 40 
+                        32 0c35.3 0 64 28.7 64 64l0 288c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 128C0 
+                        92.7 28.7 64 64 64l32 0 0-40c0-13.3 10.7-24 24-24zm0 112l-56 0c-8.8 0-16 7.2-16 16l0 48 352 
+                        0 0-48c0-8.8-7.2-16-16-16l-264 0zM48 224l0 192c0 8.8 7.2 16 16 16l320 0c8.8 0 16-7.2 
+                        16-16l0-192-352 0z" />
+                            </svg>
+                        </span>
+                        <p>17.12.2025</p>
+                    </div>
+                </div>
+                <hr class="line">
+            </section>
+            <section class="ingredients">
+                <form class="ingredientsHeader" onsubmit="return false">
+                    <h3 for="portions" class="portions">Zutaten für</h3>
+                    <div class="ingredientsPortions">
+                        <input type="number" name="portions" id="numberOfPortions" class="numberOfPortions portionsBox"
+                            min="1" max="20" value="4" required>
+                        <button id="calculatePortions" class="calculatePortions portionsBox">Portionen</button>
+                    </div>
+                </form>
+                <!-- <p class="errorbox">Bitte gebe eine Zahl zwischen 1 und 20 ein</p> -->
+                <table class="ingredientsTable" id="ingredientsTable">
+                    <tr class="tableRow">
+                        <td class="quantities">2</td>
+                        <td class="unit">Stk.</td>
+                        <td class="ingredient">Aubergine</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">0.5</td>
+                        <td class="unit">Stk.</td>
+                        <td class="ingredient">Zwiebel</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">1</td>
+                        <td class="unit">Stk.</td>
+                        <td class="ingredient">Knoblauchzehe</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">25</td>
+                        <td class="unit">g</td>
+                        <td class="ingredient">Tomatenmark</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">400</td>
+                        <td class="unit">g</td>
+                        <td class="ingredient">Tomaten, stückige</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">50</td>
+                        <td class="unit">g</td>
+                        <td class="ingredient">Mehl (Typ: 405)</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">250</td>
+                        <td class="unit">g</td>
+                        <td class="ingredient">Mozzarellakugeln</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">60</td>
+                        <td class="unit">g</td>
+                        <td class="ingredient">Parmesan</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">4</td>
+                        <td class="unit">Blätter</td>
+                        <td class="ingredient">Basilikum</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">1</td>
+                        <td class="unit">TL</td>
+                        <td class="ingredient">Salz</td>
+                    </tr>
+                    <tr class="tableRow">
+                        <td class="quantities">1</td>
+                        <td class="unit">TL</td>
+                        <td class="ingredient">Pfeffer</td>
+                    </tr>
+                </table>
+            </section>
+            <section class="preparation">
+                <h2 class="preparationHeader">Zubereitung</h2>
+                <div class="preparationTime">
+                    <div class="recipeTime recipeInfoBox">
+                        <span>
+                            <svg class="recipe_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                <path d="M464 256a208 208 0 1 1 -416 0 208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0 
+                        256 256 0 1 0 -512 0zM232 120l0 136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 
+                        33.3-6.7s4.4-25.9-6.7-33.3L280 243.2 280 120c0-13.3-10.7-24-24-24s-24 10.7-24 24z" />
+                            </svg>
+                        </span>
+                        <p>Vorbereitungszeit ca. 20 Min.</p>
+                    </div>
+                    <div class="recipeTime recipeInfoBox">
+                        <span>
+                            <svg class="recipe_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                <path d="M464 256a208 208 0 1 1 -416 0 208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0 
+                        256 256 0 1 0 -512 0zM232 120l0 136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 
+                        33.3-6.7s4.4-25.9-6.7-33.3L280 243.2 280 120c0-13.3-10.7-24-24-24s-24 10.7-24 24z" />
+                            </svg>
+                        </span>
+                        <p>Kochzeit ca. 55 Min.</p>
+                    </div>
+                </div>
+                <article class="preparationDirection">
+                    <p>
+                        Die Auberginen waschen, abtropfen lassen, putzen und in 1cm dicke Scheiben schneiden. Auf
+                        Küchenpapier ausbreiten, rundum salzen und ca. 20 min ziehen lassen. Währenddessen die Zwiebel
+                        und
+                        den Knoblauch abziehen sowie die Hälfte der Knoblauchzehe fein würfeln. Das Olivenöl in einem
+                        großen
+                        Topf erhitzen, Zwiebel und Knoblauch würfel zugeben und 3 - 4 Minuten andünsten und mit
+                        stückigen
+                        Tomaten ablöschen. Die Tomatensoße mit Salz und Pfeffer abschmecken und 10 Minuten bei mittlerer
+                        Hitze köcheln lassen.
+                    </p>
+                    <p>
+                        In der Zwischenzeit die Auberginenscheiben ausdrücken und trocken tupfen. Mehl in einen Teller
+                        oder
+                        in eine Schüssel geben und die Auberginenscheiben darin wenden. Das restliche Olivenöl in einer
+                        Pfanne erhitzen und die Aubergine darin nacheinander auf mittlerer Stufe ca. 3 Minuten von
+                        beiden
+                        Seiten goldbraun braten. Auf dem Küchenpapier legen und abtropfen lassen. <br>
+                        Mozzarella abtropfen lassen und in dünne Scheiben schneiden. Den Parmesan fein reiben. Den
+                        Basilikum
+                        waschen, abtropfen lassen, die Blätter abzupfen und in feinen Streifen schneiden
+                    </p>
+                    <p>
+                        Backofen auf 200 Grad Ober-/Unterhitze (Umluft: 180 Grad) vorheizen.
+                    </p>
+                    <p>
+                        Die Auflaufform mit dem übrigen Knoblauch ausreiben, mit einem Pinsel mit Olivenöl bestreichen
+                        und 3
+                        EL Tomatensoße in der Auflaufform verteilen. Etwa 1/3 der Auberginenscheiben dachziegelartig in
+                        die
+                        Auflaufform schichten und 1/4 des Mozzarellas darüber zupfen. Gleichmäßig mit 1 EL Basilikum
+                        sowie
+                        1/4 des Parmesans bestreuen und mit 1/3 Tomatensoße bedecken.
+                    </p>
+                    <p>
+                        Zwei weitere Schichten wie oben beschrieben darüber schichten, mit dem restlichen Käse
+                        abschließen
+                        und im vorgeheizten Ofen 30-35 Minuten goldbraun backen. Parmigiana di melanzane etwas abkühlen
+                        lassen, in Stücke schneiden und genießen.
+                    </p>
+                </article>
+            </section>
+            <section class="recipeCreator">
+                <h2 class="recipeCreatorHeader">Rezept erstellt von</h2>
+                <div class="recipeCreatorContent">
+                    <img src="./img/315788520_878365303312568_4437828059295047616_n.png" alt=""
+                        class="recipeCreator_img">
+                    <h6 class="recipeCreatorName">Maximillian</h6>
+                </div>
+            </section>
+        </main>
+    </section>
+    <section class="footersection">
+        <footer>
+            <div>
+                <img class="logofooter" src="./img/logo.png">
+                <img class="mobilelogofooter" src="./img/logo_small.png" alt="">
+            </div>
+            <div class="footerIcon">
+                <a href="https://www.facebook.com/" target="blank"><img class="icon"
+                        src="./img/icons/facebook_logo.png"></a>
+                <a href="https://www.instagram.com/" target="blank"><img class="icon"
+                        src="./img/icons/instagrram_logo.png"></a>
+                <a href="https://www.twitter.com/" target="blank"><img class="icon"
+                        src="./img/icons/twitter-logo.png"></a>
+            </div>
+        </footer>
+    </section>
+    <script src="main.js" defer></script>
+</body>
+
+</html>

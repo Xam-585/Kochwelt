@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="./img/logo_small.png">
+    <title>Kontakt</title>
+</head>
+
+<body>
+    <div class="headerwidth">
+        <header>
+            <a href="./index.html">
+                <img src="./img/logo.png" alt="Logo">
+            </a>
+            <menu class="dNone">
+                <a href="./index.html">Start</a>
+                <a href="./rezept.html">Rezept des Tages</a>
+                <a class="active" href="./kontakt.html">Kontakt</a>
+                <a href="./impressum.html">Impressum</a>
+            </menu>
+            <div class="topnav">
+                <a href="#home" class="active">
+                    <div class="mobile_nav" onclick="navBarButton(this), navbarFunction()">
+                        <!-- this: ->all elements in this container-->
+                        <div class="bar1"></div>
+                        <div class="bar2"></div>
+                        <div class="bar3"></div>
+                    </div>
+                </a>
+            </div>
+        </header>
+    </div>
+    <div id="mobileLinks" class="nav_disable nav_mobil_container dNone_nav">
+        <div>
+            <div class="navH"><a href="./index.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Start</a></div>
+            <div class="navH"><a href="./rezept.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Rezept des Tages</a></div>
+            <div class="navH"><a href="./kontakt.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Kontakt</a></div>
+            <div class="navH"><a href="./impressum.html" class="mobile-links"
+                    style="text-decoration: none; scale:none">Impressum</a></div>
+        </div>
+    </div>
+    <section class="mainwidth">
+        <main class="contact">
+            <section class="contactForm">
+                <h2 class="contactFormHeader">Kontaktiere uns</h2>
+                <form action="https://formspree.io/f/meejjyjo" method="POST">
+                    <div class="contactForm_input">
+                        <label class="contactForm_label" for="name">Dein Name:</label>
+                        <input name="name" type="text" id="name" class="Input_data" required>
+                    </div>
+                    <div class="contactForm_input">
+                        <label class="contactForm_label" for="email">Deine Email:</label>
+                        <input name="email" type="text" id="email" class="Input_data" required>
+                    </div>
+                    <div class="contactForm_input">
+                        <label class="contactForm_label" for="message">Deine Nachricht:</label>
+                        <textarea name="message" id="message" class="Input_message" required></textarea>
+                    </div>
+                    <div class="button_contact">
+                        <button type="submit">Abschicken</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </section>
+    <section class="footersection">
+        <footer>
+            <div>
+                <img class="logofooter" src="./img/logo.png">
+                <img class="mobilelogofooter" src="./img/logo_small.png" alt="">
+            </div>
+            <div class="footerIcon">
+                <a href="https://www.facebook.com/" target="blank"><img class="icon"
+                        src="./img/icons/facebook_logo.png"></a>
+                <a href="https://www.instagram.com/" target="blank"><img class="icon"
+                        src="./img/icons/instagrram_logo.png"></a>
+                <a href="https://www.twitter.com/" target="blank"><img class="icon"
+                        src="./img/icons/twitter-logo.png"></a>
+            </div>
+        </footer>
+    </section>
+    <script src="main.js" defer></script>
+</body>
+
+</html>

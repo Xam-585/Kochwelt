@@ -1,0 +1,1178 @@
+/* Schriftart */
+@font-face {
+    font-family: raleway;
+    src: url(./fonts/Raleway-VariableFont_wght.ttf);
+}
+
+/* Allgemein */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    font-family: 'raleway', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 44px;
+    font-family: 'raleway', sans-serif;
+    font-weight: 700;
+    color: #333;
+}
+
+h2 {
+    font-size: 35px;
+    font-family: 'raleway', sans-serif;
+    font-weight: 700;
+    color: #333;
+}
+
+h3 {
+    font-size: 26px;
+    font-family: 'raleway', sans-serif;
+    font-weight: 700;
+    color: #333;
+}
+
+p {
+    font-size: 22px;
+    font-family: 'raleway', sans-serif;
+    font-weight: 400;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    font-size: 20px;
+    transition: all 0.75s;
+}
+
+a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 6px;
+    text-underline-position: under;
+    text-underline-offset: 6px;
+    color: green;
+    scale: 1.05;
+    transition: 0.75s;
+}
+
+
+.active {
+    text-decoration: underline;
+    text-decoration-thickness: 6px;
+    text-underline-position: under;
+    text-underline-offset: 6px;
+    color: green;
+}
+
+.nav_disable {
+    display: none;
+}
+
+.topnav {
+    display: none;
+}
+
+table {
+    font-size: 22px;
+    font-family: 'raleway', sans-serif;
+    font-weight: 400;
+}
+
+td {
+    padding: 16px 16px;
+}
+
+button {
+    background-color: rgba(15, 130, 17, 0.87);
+    border-radius: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    height: 40px;
+    width: 200px;
+    transition: all 0.75s;
+}
+
+button:hover {
+    scale: 1.05;
+    cursor: pointer;
+    background-color: darkgreen;
+}
+
+.icon {
+    height: 48px;
+    width: 48px;
+    transition: all 0.75s;
+}
+
+.icon:hover {
+    scale: 1.1;
+    cursor: pointer;
+}
+
+label {
+    font-size: 22px;
+    font-family: 'raleway', sans-serif;
+    font-weight: 400;
+}
+
+input {
+    font-size: 22px;
+    font-family: 'raleway', sans-serif;
+    font-weight: 400;
+}
+
+textarea {
+    font-size: 22px;
+    font-family: 'raleway', sans-serif;
+    font-weight: 400;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    height: 124px;
+    width: 1920px;
+    max-width: 1920px;
+    padding: 0 144px;
+}
+
+.headerwidth {
+    box-shadow: 0 0px 15px 1px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+}
+
+header img {
+    block-size: 80%;
+}
+
+header a {
+    display: flex;
+    align-items: center;
+}
+
+menu {
+    display: flex;
+    align-items: self-end;
+    gap: 24px;
+}
+
+menu a {
+    padding-bottom: 12px;
+}
+
+/* main */
+main {
+    max-width: 1920px;
+    flex-grow: 1;
+    min-height: 100vh;
+}
+
+.mainwidth {
+    display: flex;
+    justify-content: center;
+}
+
+.foodIdeasstart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 144px 144px;
+    max-width: 1920px;
+}
+
+.foodIdeas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 144px 144px;
+    max-width: 1920px;
+    width: 100%;
+}
+
+.foodideasbackground {
+    display: flex;
+    background-color: #ddd;
+    justify-content: center;
+
+}
+
+.foodIdeas_img {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.foodIdeas_recipe {
+    height: 300px;
+    width: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.recipe {
+    margin: 4vh 0;
+    text-align: center;
+    transition: all 0.75s;
+}
+
+.recipe:hover {
+    scale: 1.1;
+    cursor: pointer;
+}
+
+.recipeName {
+    padding: 28px 0 20px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.rezeptOfday {
+    padding: 144px;
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+}
+
+.rezeptOfday img {
+    border-radius: 8px;
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.rezeptOfday_description {
+    display: flex;
+    flex-direction: column;
+    font-size: 22px;
+    gap: 50px;
+    padding-right: 124px;
+}
+
+.rezeptOfday_description h2 {
+    padding-bottom: 24px;
+}
+
+.panvswoksect {
+    padding: 144px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    max-width: 1920px;
+}
+
+.panvswoksect div {
+    display: flex;
+    gap: 48px;
+}
+
+.panvswoksect img {
+    width: 440px;
+    height: 400px;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+.recipeHeader {
+    padding: 144px 144px 0;
+}
+
+.recipeHeader h1 {
+    padding: 0 0 16px;
+}
+
+.recipeMainImg {
+    width: 100%;
+    height: 32vh;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.recipeInfo {
+    padding: 24px 0 32px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 24px;
+}
+
+.recipeInfoBox {
+    background-color: #ddd;
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+.recipe_icon {
+    height: 20px;
+    margin-top: 4px;
+}
+
+.recipeTime {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.recipeLevel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.recipeDate {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.line {
+    opacity: 0.25;
+}
+
+.ingredients {
+    padding: 8px 144px;
+}
+
+.ingredientsHeader {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.ingredientsPortions {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 8px 0 0 8px;
+}
+
+.portionsBox {
+    border: none;
+    font-size: 22px;
+}
+
+.numberOfPortions {
+    border-radius: 8px 0 0 8px;
+    padding: 6px 32px 6px 24px;
+}
+
+.calculatePortions:hover {
+    scale: 1;
+    background-color: darkgreen;
+}
+
+.ingredientsTable {
+    border-collapse: collapse;
+    margin: 16px 0;
+    table-layout: fixed;
+    width: 100%;
+}
+
+.tableRow:nth-child(2n + 1) {
+    background-color: #ddd;
+}
+
+td:nth-child(1) {
+    width: 40px;
+    text-align: right;
+}
+
+td:nth-child(3) {
+    width: 80%;
+}
+
+tr,
+td:nth-child(1) {
+    border-radius: 8px 0 0 8px;
+}
+
+tr,
+td:nth-child(3) {
+    border-radius: 0 8px 8px 0;
+}
+
+.preparation {
+    padding: 0 144px 24px;
+}
+
+.preparationTime {
+    padding: 24px 0 32px;
+    display: flex;
+    gap: 24px;
+}
+
+.preparationDirection p {
+    padding: 8px 0;
+}
+
+.recipeCreator {
+    padding: 60px 144px 144px;
+}
+
+.recipeCreatorContent {
+    padding: 16px 0;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.recipeCreator_img {
+    height: 88px;
+    width: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 10%;
+}
+
+.recipeCreatorName {
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 144px 144px;
+
+}
+
+.contactForm {
+    background-color: #ddd;
+    padding: 32px;
+    border-radius: 16px;
+    width: 50vh;
+}
+
+.contactFormHeader {
+    padding-bottom: 24px;
+}
+
+.contactForm_input {
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 24px;
+}
+
+.contactForm_label {
+    padding: 0 0 8px;
+}
+
+.Input_data {
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+}
+
+.Input_message {
+    height: 20vh;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    resize: none;
+}
+
+.button_contact {
+    display: flex;
+    justify-content: center;
+}
+
+.impressum {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 144px 144px;
+}
+
+.impressumContainer {
+    background-color: #ddd;
+    padding: 48px;
+    border-radius: 16px;
+}
+
+.impressumContainer_header {
+    padding: 24px 0 8px;
+}
+
+.impressumContainer_text {
+    margin: 8px 0;
+}
+
+.datenschutz_text {
+    margin: 8px 0 32px;
+}
+
+.impressumRecht:hover {
+    text-decoration: none;
+    text-decoration-thickness: none;
+    text-underline-position: none;
+    text-underline-offset: none;
+    color: #333;
+}
+
+/* footer */
+.footerIcon {
+    display: flex;
+    gap: 40px;
+}
+
+.footersection {
+    display: flex;
+    justify-content: center;
+    background-color: #444;
+    bottom: 0;
+    width: 100%;
+
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 48px 144px;
+    max-width: 1920px;
+    width: 1920px;
+}
+
+.mobilelogofooter {
+    display: none;
+}
+
+/* media queries */
+
+@media(max-width: 1244px) {
+
+    /* Header */
+    header {
+        height: 112px;
+        padding: 0 124px;
+    }
+
+    menu {
+        gap: 20px;
+    }
+
+    /* main */
+    .foodIdeasstart {
+        padding: 124px;
+    }
+
+    .foodIdeas {
+        padding: 124px;
+    }
+
+    .foodIdeas_recipe {
+        height: 256px;
+        width: 256px;
+    }
+
+    .rezeptOfday {
+        padding: 124px;
+    }
+
+    .panvswoksect {
+        padding: 124px;
+    }
+
+    .recipeHeader {
+        padding: 16px 124px 0;
+    }
+
+    .ingredients {
+        padding: 8px 124px;
+    }
+
+    .preparation {
+        padding: 0 124px 24px;
+    }
+
+    .recipeCreator {
+        padding: 0 124px;
+    }
+
+    .contact {
+        padding: 24px 124px;
+    }
+
+    .impressum {
+        padding: 32px 124px;
+    }
+
+    /* footer */
+    footer {
+        padding: 48px 124px;
+    }
+}
+
+@media(max-width: 1100px) {
+
+    /* Allgemein */
+    h3 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    a {
+        font-size: 18px;
+    }
+
+    /* Header */
+    header {
+        padding: 0 96px;
+    }
+
+    header img {
+        block-size: 65%;
+    }
+
+    /* main */
+    .foodIdeasstart {
+        padding: 96px;
+    }
+
+    .foodIdeas {
+        padding: 96px;
+    }
+
+    .foodIdeas_recipe {
+        height: 200px;
+        width: 200px;
+    }
+
+    .rezeptOfday {
+        padding: 96px;
+    }
+
+    .rezeptOfday img {
+        height: 256px;
+    }
+
+    .rezeptOfday_description {
+        padding-right: 0;
+    }
+
+    .panvswoksect {
+        padding: 96px;
+    }
+
+    .panvswoksect img {
+        width: 356px;
+        height: 300px;
+    }
+
+    .recipeHeader {
+        padding: 16px 96px 0;
+    }
+
+    .ingredients {
+        padding: 8px 96px;
+    }
+
+    td:nth-child(3) {
+        width: 75%;
+    }
+
+    .preparation {
+        padding: 0 96px 24px;
+    }
+
+    .recipeCreator {
+        padding: 0 96px;
+    }
+
+    .contact {
+        padding: 24px 96px;
+    }
+
+    .impressum {
+        padding: 32px 96px;
+    }
+
+    /* footer */
+    footer {
+        padding: 48px 96px;
+    }
+}
+
+@media(max-width: 980px) {
+
+    /* Header */
+    header {
+        padding: 0 64px;
+    }
+
+    header img {
+        block-size: 60%;
+    }
+
+    /* main */
+    .foodIdeasstart {
+        padding: 64px;
+    }
+
+    .foodIdeas {
+        padding: 64px;
+    }
+
+    .rezeptOfday {
+        padding: 64px;
+    }
+
+    .rezeptOfday img {
+        height: 224px;
+    }
+
+    .panvswoksect {
+        padding: 64px;
+    }
+
+    .panvswoksect img {
+        width: 256px;
+        height: 224px;
+        border-radius: 16px;
+        object-fit: cover;
+    }
+
+    .recipeHeader {
+        padding: 16px 64px 0;
+    }
+
+    .ingredients {
+        padding: 8px 64px;
+    }
+
+    td:nth-child(3) {
+        width: 70%;
+    }
+
+    .preparation {
+        padding: 0 64px 24px;
+    }
+
+    .recipeCreator {
+        padding: 0 64px;
+    }
+
+    .contact {
+        padding: 12px 64px;
+    }
+
+    .impressum {
+        padding: 12px 64px;
+    }
+
+    /* footer */
+    footer {
+        padding: 24px 64px;
+    }
+
+    footer img {
+        height: 96px;
+    }
+}
+
+@media(max-width: 860px) {
+
+    /* Allgemein */
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    a {
+        font-size: 18px;
+    }
+
+    table {
+        font-size: 18px;
+    }
+
+    label {
+        font-size: 18px;
+    }
+
+    input {
+        font-size: 18px;
+    }
+
+    textarea {
+        font-size: 18px;
+    }
+
+    article {
+        font-size: 18px;
+    }
+
+    /* Header */
+    header {
+        padding: 0 48px;
+    }
+
+    header img {
+        block-size: 55%;
+    }
+
+    /* main */
+    .foodIdeasstart {
+        padding: 48px;
+    }
+
+    .foodIdeas {
+        padding: 48px;
+    }
+
+    .foodIdeas_img {
+        flex-direction: column;
+    }
+
+    .foodIdeas_recipe {
+        width: 356px;
+        height: 356px;
+    }
+
+    .rezeptOfday {
+        padding: 48px;
+    }
+
+    .rezeptOfday_description {
+        gap: 24px;
+    }
+
+    .panvswoksect {
+        padding: 48px;
+        align-items: center;
+    }
+
+    .panvswoksect div {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .panvswoksect img {
+        width: 224px;
+        height: 188px;
+    }
+
+    .recipeHeader {
+        padding: 16px 48px 0;
+    }
+
+    .ingredients {
+        padding: 8px 48px;
+    }
+
+    .preparation {
+        padding: 0 48px 24px;
+    }
+
+    .recipeCreator {
+        padding: 0 48px;
+    }
+
+    .contact {
+        padding: 12px 48px;
+    }
+
+    .impressum {
+        padding: 12px 48px;
+    }
+
+    /* footer */
+    footer {
+        padding: 24px 48px;
+    }
+
+    footer img {
+        height: 80px;
+    }
+}
+
+@media(max-width: 795px) {
+
+    /* burger menu */
+    .dNone {
+        display: none;
+    }
+
+    .topnav {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    .rezeptOfday {
+        flex-direction: column;
+    }
+
+    .mobile_nav {
+        display: inline-block;
+        cursor: pointer;
+    }
+
+    .bar1,
+    .bar2,
+    .bar3 {
+        width: 35px;
+        height: 5px;
+        background-color: #333;
+        margin: 6px 0;
+        transition: 0.4s;
+    }
+
+    .change .bar1 {
+        transform: translate(0, 11px) rotate(-45deg);
+    }
+
+    .change .bar2 {
+        opacity: 0;
+    }
+
+    .change .bar3 {
+        transform: translate(0, -11px) rotate(45deg);
+    }
+
+    .nav_disable {
+        display: none;
+    }
+
+    .mobile-links {
+        display: flex;
+        padding: 40px 40px;
+        background-color: #444;
+        color: white;
+        text-decoration: none;
+    }
+
+    .mobile-links :hover {
+        background-color: black;
+    }
+
+    .nav_mobil_container {
+
+        margin: 0;
+        padding: 0;
+    }
+
+    .navH :hover {
+        background-color: rgba(142, 226, 134, 0.959);
+        color: black;
+    }
+}
+
+@media(min-width: 795px) {
+    .dNone_nav {
+        display: none;
+    }
+}
+
+@media(max-width: 640px) {
+
+    header {
+        padding: 0 25px;
+    }
+
+    .foodIdeasstart {
+        padding: 25px;
+    }
+
+    .foodIdeas {
+        padding: 48px 25px 48px 25px;
+    }
+
+    .panvswoksect {
+        padding: 48px 25px 48px 25px;
+    }
+
+    h2 {
+        font-size: 17px;
+        text-align: center;
+    }
+
+    .foodIdeas_recipe {
+        width: 200px;
+        height: 200px;
+    }
+
+    .recipeName {
+        font-size: 16px;
+    }
+
+    .recipe {
+        margin: 2vh 0;
+    }
+
+    .logofooter {
+        display: none;
+    }
+
+    .icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .footerIcon {
+        gap: 20px;
+    }
+
+    footer {
+        padding: 24px 25px;
+    }
+
+    .mobilelogofooter {
+        display: unset;
+        width: 30px;
+        height: 30px;
+    }
+
+    .rezeptOfday img {
+        width: 200px;
+        height: 150px;
+    }
+
+    .preparation {
+        padding: 8px 16px;
+    }
+
+    .ingredients {
+        padding: 8px 16px;
+    }
+
+    article {
+        font-size: 15px;
+        text-align: center;
+    }
+
+
+    .rezeptOfday {
+        flex-direction: column;
+        align-items: center;
+        padding: 48px 25px 48px 25px;
+    }
+
+    .rezeptOfday_description {
+        align-items: center;
+    }
+
+    .rezeptOfday_description div {
+        justify-items: center;
+    }
+
+    .panvswoksect div {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .panvswoksect img {
+        scale: 0.9;
+    }
+
+    p {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .recipeInfo {
+        flex-direction: column;
+    }
+
+    .ingredientsHeader {
+        flex-direction: column;
+    }
+
+    .ingredientsPortions {
+        scale: 0.65;
+    }
+
+    tr {
+        display: flex;
+    }
+
+    table {
+        font-size: 15px;
+    }
+
+    td {
+        padding: 8px 8px;
+    }
+
+    .preparationTime {
+        flex-direction: column;
+    }
+
+    .preparationHeader {
+        text-align: center;
+
+    }
+
+    .recipeCreatorContent {
+        flex-direction: column;
+    }
+
+    .recipeCreatorHeader {
+        text-align: center;
+    }
+
+    .mainwidth {
+        flex-direction: column;
+    }
+
+    .recipeHeader {
+        padding: 8px 16px 0;
+    }
+
+    h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .recipeCreatorName {
+        font-size: 17px;
+    }
+
+    .impressumContainer {
+        padding: 25px;
+    }
+
+    .impressum {
+        padding: 48px 25px 48px 25px;
+    }
+
+    .contact {
+        padding: 48px 25px 48px 25px;
+    }
+
+    label {
+        font-size: 15px;
+    }
+}
